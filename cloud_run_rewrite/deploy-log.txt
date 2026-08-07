@@ -1,0 +1,7 @@
+2026-08-06 — Redeploy Cloud Run
+Service: fde-pnl-api
+Region: europe-west1
+Revision: fde-pnl-api-00006-wc5
+URL: https://fde-pnl-api-198971893116.europe-west1.run.app
+Changes: 6 endpoints (incl. GET /api/v1/pnl/{id}/analisis)
+Verify: pytest 40 passed · 6 tools prod OK (pnl_tool.py)
